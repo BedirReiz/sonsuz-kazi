@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Sonsuz Kazı: Derinliklerin Sırrı</title>
+<meta name="claude:search" content="Sonsuz Kazı, telefonda dokunarak oynanan Türkçe bir madencilik oyunu. Oyuncu toprağı ve kayayı kazar, maden satar, kazma ve robot geliştirir, yer altı üssü ve şirket kurar, portallarla başka gezegenlere geçer. Canvas ile çizilmiş karanlık yer altı görünümü; sonsuz kazı, idle olmayan mining game.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#17110d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sonsuz Kazı">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="hud">
+  <div class="top">
+    <div class="dep"><div id="hDep" class="big">0 m</div><div id="hRec" class="sub">Rekor 0 m</div></div>
+    <div class="mon"><div id="hMon" class="big">0 ₺</div><button id="hPick" data-a="tab:up" aria-label="Kazma"><img id="hPickI" alt=""><span id="hPow"></span></button></div>
+  </div>
+  <button id="hBag" data-a="tab:inv" aria-label="Çanta"><span id="hBagF"></span><b id="hBagT"></b></button>
+  <button id="hQuest" data-a="page:gorev"><span id="hQT"></span><i id="hQP"></i></button>
+</div>
+<div id="side">
+  <button data-a="scan" aria-label="Tara"><svg viewBox="0 0 24 24"><path d="M12 12 19 6M12 3a9 9 0 1 0 9 9M12 7.5a4.5 4.5 0 1 0 4.5 4.5"/><circle cx="12" cy="12" r="1.3"/></svg><span>Tara</span></button>
+  <button data-a="page:asansor" aria-label="Asansör"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m9 10 3-3 3 3M9 14l3 3 3-3"/></svg><span>Asansör</span></button>
+  <button data-a="quicksell" id="qs" aria-label="Sat"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 17V7m-2.5 5L14 9m-6.500 6L14 12m-4 5c4 0 6-2 6-5"/></svg><span>Sat</span></button>
+  <button data-a="page:menu" aria-label="Menü"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menü</span><i id="mDot"></i></button>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<div id="reveal" hidden></div>
+<section id="sheet" hidden><header><button id="shB" data-a="page:menu" aria-label="Geri">‹</button><h2 id="shT"></h2><button data-a="close" aria-label="Kapat">×</button></header><nav id="shN"></nav><div id="shC"></div></section>
+<nav id="tabs"></nav>
+<div id="dlg" hidden></div>
+<div id="boot"><h1>Sonsuz Kazı</h1><p>Derinliklerin Sırrı</p><div class="bar"><i id="bootI"></i></div><p id="bootT">Kayalar yontuluyor</p></div>
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/game.js"></script>
+<script src="js/save.js"></script>
+<script src="js/art.js"></script>
+<script src="js/render.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
